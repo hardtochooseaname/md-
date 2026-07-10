@@ -1,0 +1,8 @@
+node_modules/
+dist/
+server/dist/
+.data/
+.cursor/
+*.log
+.DS_Store
+heavy_text.txt
